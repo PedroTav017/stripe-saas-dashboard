@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground: #e6e8eb;
+  --background: #050608;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  background-image: radial-gradient(circle at 50% -20%, #151b23 0%, #050608 80%);
+  min-height: 100vh;
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-nasa-navy/50 backdrop-blur-md border border-nasa-border/50 shadow-lg;
+  }
+  
+  .tech-border {
+    @apply relative border border-nasa-border;
+  }
+  
+  .tech-border::before {
+    content: '';
+    @apply absolute -top-[1px] -left-[1px] w-2 h-2 border-t-2 border-l-2 border-nasa-gray/50 pointer-events-none;
+  }
+  
+  .tech-border::after {
+    content: '';
+    @apply absolute -bottom-[1px] -right-[1px] w-2 h-2 border-b-2 border-r-2 border-nasa-gray/50 pointer-events-none;
+  }
+}
