@@ -2,9 +2,10 @@
 
 > **“A subscription gateway to planetary intelligence.”**
 
-Cosmic Data Terminal is a premium, portfolio-grade space intelligence SaaS platform built with **Next.js 14 App Router**, **TypeScript**, and **Tailwind CSS**. Its visual design direction is strictly **NASApunk**—inspired by SpaceX telemetry controls, NASA internal mission software, and high-fidelity aerospace instrumentation.
+Cosmic Data Terminal is a space intelligence SaaS platform mock built with **Next.js 14 App Router**, **TypeScript**, and **Tailwind CSS**. Its visual design direction is strictly **NASApunk** inspired by SpaceX telemetry controls, NASA internal mission software, and high-fidelity aerospace instrumentation.
 
-No cyberpunk neon glow. This is a grounded, clean, scientific dashboard system with modern visual polish.
+> [!NOTE]
+> **Portfolio / Concept Showcase**: Cosmic Data Terminal is an interactive mock project designed to demonstrate a high-fidelity space terminal UI with a core focus on **Stripe subscriptions/payments & Database integration**. It serves as a visual concept and developer portfolio piece, simulating an analyst AI system via OpenRouter AI. It does not connect to real space systems. Deployed version uses free model **openai/gpt-oss-120b:free** therefore responses may be laggy and not have as much quality compared to any paid model.
 
 ---
 
@@ -79,18 +80,5 @@ npm run dev
 ```
 
 The terminal interface will be active at `http://localhost:3000`.
-
----
-
-## 🌐 Deployment to Vercel
-
-Cosmic Data Terminal is configured for optimized deployment on Vercel.
-
-1. Create a new project in the **Vercel Dashboard**.
-2. Link your repository.
-3. Supply all environment secrets defined in your `.env.local`.
-4. Click **Deploy**. Vercel will build and host your production instance instantly.
-
----
 
 *All Systems Nominal. Mission is GO.*
